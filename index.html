@@ -390,7 +390,7 @@ footer{
   <section class="sect">
     <div class="sect-h">
       <h2 class="sect-t" id="works" tabindex="-1"><span class="kick">制作物</span><span lang="en">WORKS</span></h2>
-      <p class="sect-m"><b>14</b>PUBLISHED</p>
+      <p class="sect-m"><b>19</b>PUBLISHED</p>
     </div>
     <p class="sect-note"><span class="on-wide">カードを<b>クリック</b>すると詳細が表示されます。<b>ダブルクリック</b>で選択プロジェクトが開きます。</span><span class="on-narrow">カードを<b>タップ</b>すると詳細が開きます。移動するときは、詳細の中の<b>リンク</b>から。</span></p>
 
@@ -422,8 +422,26 @@ footer{
       </section>
 
       <section class="group">
-        <p class="glabel">Claude Code <span class="bar"></span> 2</p>
+        <p class="glabel">Claude Code <span class="bar"></span> 3</p>
         <div class="grid">
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/44d7d59d71a85f" data-artt="GitHub版「今年のハイライト」を出してくれるClaude Code Skillを作った" href="https://github.com/yukurash/kotoshi" target="_blank" rel="noopener"
+           data-ja="GitHub（と Zenn）の一年を、Wrapped 風のストーリースライドにする"
+           data-ch="Claude Code plugin" data-into="Claude Code のプラグイン"
+           data-tech="Claude Code · Node.js · GitHub GraphQL" data-host="github.com/yukurash"
+           data-desc="「今年のハイライト作って」と頼むと、Claude が一年分のアクティビティを集めて数字を読み、一言ずつコメントを添えたスライドを HTML で作る。草の生え方、いちばん燃えた月、曜日×時間帯のタイプ判定、AI と書いたコミットの割合、Zenn の記事といいねまで。プライベートリポジトリ名は既定で伏せる。依存ゼロ、Node 20 以上。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="14" y="5" width="20" height="38" rx="2"/>
+            <path d="M17 9h4M23 9h4M29 9h2" stroke-width="2.2"/>
+            <rect x="18" y="26" width="3" height="11" fill="currentColor" stroke="none"/>
+            <rect x="22.5" y="20" width="3" height="17" fill="currentColor" stroke="none"/>
+            <rect x="27" y="30" width="3" height="7" fill="currentColor" stroke="none" opacity=".45"/>
+          </svg></span>
+          <span class="nm">kotoshi</span>
+          <span class="ja">GitHub の一年を Wrapped 風スライドにする</span>
+          <span class="mk"><span class="id">PL</span><span class="doc">解説記事</span></span>
+          <span class="cd">一年分のアクティビティを集め、Claude が一言ずつ添えたストーリースライドを HTML で作る。Zenn の一年も入る。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/44d7d59d71a85f" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
         <a class="cell" data-art="https://zenn.dev/yukurash/articles/5ac67eada8c3bb" data-artt="Claude Code のステータスラインをドラクエ風にした" href="https://github.com/yukurash/claude-rpg-statusline" target="_blank" rel="noopener"
            data-ja="Claude Code の残量を、RPG のステータスウィンドウで表示する"
            data-ch="git clone / npm script" data-into="~/.claude/settings.json"
@@ -557,6 +575,46 @@ footer{
       </section>
 
       <section class="group">
+        <p class="glabel">AI パイプライン <span class="bar"></span> 2</p>
+        <div class="grid">
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/06a7c7de0f2ebc" data-artt="【AmiVoice】配信終了から約20秒でタイムスタンプを自動生成する仕組みを作った" href="https://github.com/yukurash/chapterbot" target="_blank" rel="noopener"
+           data-ja="収録が終わった瞬間に、固有名詞を外さないチャプターを出す"
+           data-ch="GitHub リポジトリ（Python CLI）" data-into="Python 3.11 の仮想環境|AmiVoice API（ログ保存なし）"
+           data-tech="Python · AmiVoice API · Claude Code" data-host="github.com/yukurash"
+           data-desc="ポッドキャストや配信の音声を AmiVoice でリアルタイムに認識し、終了と同時にタイムスタンプ付きの目次を出す。過去のショーノートから固有名詞の辞書を作って単語登録し、見出しの表記を外さない。信頼度の低い固有名詞には「要確認」を付けるので、人が見直すのはそこだけで済む。実在の番組4回分での評価結果も公開している。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M5 24h3M11 18v12M15 14v20M19 20v8M23 16v16M27 22v4M31 12v24M35 19v10M39 22v4M43 24h1" stroke-width="2"/>
+            <path d="M13 6v4M29 6v4M41 6v4" stroke-width="2.4"/>
+            <path d="M13 38v4M29 38v4M41 38v4" opacity=".45"/>
+          </svg></span>
+          <span class="nm">chapterbot</span>
+          <span class="ja">配信が終わった瞬間にチャプターを出す</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">AmiVoice の単語登録で固有名詞を外さず、終了と同時に目次を出す。自信のない語には「要確認」の印。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/06a7c7de0f2ebc" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/c5ee6ecb076e7e" data-artt="【ローカルLLM】撮った動画をその場でAIが編集してくれる時代に" href="https://github.com/yukurash/localcut" target="_blank" rel="noopener"
+           data-ja="映像は手元に残し、言葉だけをクラウドの LLM に渡して旅 Vlog を編集する"
+           data-ch="GitHub リポジトリ（MCP サーバー）" data-into="Python 3.11 の仮想環境|LM Studio（ローカル VLM）|Claude Code / GitHub Copilot の MCP"
+           data-tech="Python · Local VLM · MCP · ffmpeg" data-host="github.com/yukurash"
+           data-desc="撮った素材をローカルの VLM が1ショット1行のテキストに変え、クラウドの LLM はそのテキストだけを読んで構成・タイトル・テロップを決める。顔ぼかしと書き出しも手元で行い、生の映像は外に出さない。MCP の戻り値はすべて egress gate を通り、住所や電話番号をマスクして、送ったテキストを全文記録する。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="5" y="24" width="26" height="18"/>
+            <path d="M9 24v18M27 24v18" opacity=".45"/>
+            <path d="M14 30l7 3-7 3z" fill="currentColor" stroke="none"/>
+            <path d="M33 16a5 5 0 0 1 9.5 1.5A4 4 0 0 1 41 25h-8a4.5 4.5 0 0 1 0-9z"/>
+            <path d="M24 20l5-5m0 0h-4m4 0v4" stroke-width="2"/>
+          </svg></span>
+          <span class="nm">localcut</span>
+          <span class="ja">映像は手元、言葉は空へ — 旅 Vlog 編集</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">ローカル VLM が映像をテキストにし、クラウド LLM はその文字だけで編集を決める。生の映像は外に出さない。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/c5ee6ecb076e7e" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        </div>
+      </section>
+
+      <section class="group">
         <p class="glabel">GitHub ツール <span class="bar"></span> 1</p>
         <div class="grid">
         <a class="cell" data-art="https://zenn.dev/yukurash/articles/d83f1626b46463" data-artt="【GitHub版たまごっち】コミットで育つピクセルペット「Commit Pet」を作った" href="https://github.com/marketplace/actions/commit-pet" target="_blank" rel="noopener"
@@ -584,8 +642,26 @@ footer{
       </section>
 
       <section class="group">
-        <p class="glabel">検証 <span class="bar"></span> 5</p>
+        <p class="glabel">検証 <span class="bar"></span> 6</p>
         <div class="grid">
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/d1f87ed4b643f6" data-artt="AI GatewayでLLMの使いすぎは防げる？Azure API Management で検証した" href="https://github.com/yukurash/azure-ai-gateway-token-lab" target="_blank" rel="noopener"
+           data-ja="Azure API Management のトークン上限が、実際にどこまで守られるかを測る"
+           data-ch="GitHub リポジトリ（検証キット）" data-into="Azure API Management（Developer）|Node.js（クラウドなしで再集計）"
+           data-tech="Azure API Management · Azure OpenAI · Node.js" data-host="github.com/yukurash"
+           data-desc="llm-token-limit で800トークンの上限を設定し、通常応答（事前推定 ON／OFF）とストリーミングを並列数1・4・8で試す。実消費は最大1,472トークンで、上限を84%超えた。公開したリクエスト記録だけで、全試行の合計と超過をクラウドなしで再計算・検査できる。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M7 7v34h34" opacity=".45"/>
+            <path d="M5 20h38" stroke-dasharray="4 3"/>
+            <rect x="12" y="26" width="6" height="15" fill="currentColor" stroke="none" opacity=".45"/>
+            <rect x="21" y="12" width="6" height="29" fill="currentColor" stroke="none"/>
+            <rect x="30" y="12" width="6" height="29" fill="currentColor" stroke="none"/>
+          </svg></span>
+          <span class="nm">azure-ai-gateway-token-lab</span>
+          <span class="ja">AI Gateway で LLM の使いすぎは防げるか</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">800トークンの上限に対し、並列で送ると実消費は最大1,472。公開記録だけで結果を再計算できる。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/d1f87ed4b643f6" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
         <a class="cell" data-art="https://zenn.dev/yukurash/articles/8c286e586afa44" data-artt="【Jev vs GPT】比較検証するAPI費用は1/148、判断時間は1/14になった" href="https://yukurash.github.io/jev-playwright-repair-lab/" target="_blank" rel="noopener"
            data-ja="GPT-5.5・Jev・ルールに同じ操作候補を渡し、判断時間と費用を比べる"
            data-ch="公開デモ（保存済みの実測を再生）" data-into="ブラウザのタブ"
@@ -671,6 +747,31 @@ footer{
           <span class="cd">デモ環境に障害を注入し、MCP 経由の観測データあり／なしで Claude の原因究明を6シナリオ比較する。</span>
         </a>
         <a class="artlink" href="https://zenn.dev/yukurash/articles/2db3e70a9d8b9b" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        </div>
+      </section>
+
+      <section class="group">
+        <p class="glabel">サンプル集 <span class="bar"></span> 1</p>
+        <div class="grid">
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/13d11e063d0f99" data-artt="【5分でわかる Foundry Tools シリーズ】Azure Language の感情分析" href="https://github.com/yukurash/zenn-5min-foundry-tools" target="_blank" rel="noopener"
+           data-ja="Azure の AI サービスを、Bicep 1本と最小コードで5分で試す"
+           data-ch="GitHub リポジトリ（サンプルコード）" data-into="Azure（Bicep でデプロイ）|Python のサンプル"
+           data-tech="Azure AI Services · Bicep · Python" data-host="github.com/yukurash"
+           data-desc="Zenn のシリーズ「5分でわかる Foundry Tools」のサンプルコード集。感情分析、請求書の読み取り、有害テキストの検出、画像のタグと OCR、英語の発音評価を、記事ごとのフォルダにすぐデプロイできる Bicep と最小コードで置いている。認証はキーを持たない Entra ID 方式。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M15 8h-6v32h6M33 8h6v32h-6"/>
+            <rect x="17" y="14" width="6" height="6" fill="currentColor" stroke="none"/>
+            <rect x="25" y="14" width="6" height="6"/>
+            <rect x="17" y="22" width="6" height="6"/>
+            <rect x="25" y="22" width="6" height="6" fill="currentColor" stroke="none"/>
+            <rect x="17" y="30" width="6" height="6" fill="currentColor" stroke="none" opacity=".45"/>
+          </svg></span>
+          <span class="nm">5min Foundry Tools</span>
+          <span class="ja">5分でわかる Foundry Tools シリーズ</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">Azure の AI サービス5種を、Bicep 1本と最小コードで試せる。記事ごとにフォルダを用意。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/13d11e063d0f99" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
         </div>
       </section>
 
