@@ -390,7 +390,7 @@ footer{
   <section class="sect">
     <div class="sect-h">
       <h2 class="sect-t" id="works" tabindex="-1"><span class="kick">制作物</span><span lang="en">WORKS</span></h2>
-      <p class="sect-m"><b>19</b>PUBLISHED</p>
+      <p class="sect-m"><b>22</b>PUBLISHED</p>
     </div>
     <p class="sect-note"><span class="on-wide">カードを<b>クリック</b>すると詳細が表示されます。<b>ダブルクリック</b>で選択プロジェクトが開きます。</span><span class="on-narrow">カードを<b>タップ</b>すると詳細が開きます。移動するときは、詳細の中の<b>リンク</b>から。</span></p>
 
@@ -751,27 +751,72 @@ footer{
       </section>
 
       <section class="group">
-        <p class="glabel">サンプル集 <span class="bar"></span> 1</p>
+        <p class="glabel">5分でわかる Foundry Tools <span class="bar"></span> 4</p>
         <div class="grid">
-        <a class="cell" data-art="https://zenn.dev/yukurash/articles/13d11e063d0f99" data-artt="【5分でわかる Foundry Tools シリーズ】Azure Language の感情分析" href="https://github.com/yukurash/zenn-5min-foundry-tools" target="_blank" rel="noopener"
-           data-ja="Azure の AI サービスを、Bicep 1本と最小コードで5分で試す"
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/13d11e063d0f99" data-artt="【5分でわかる Foundry Tools シリーズ】Azure Language の感情分析" href="https://github.com/yukurash/zenn-5min-foundry-tools/tree/main/language-sentiment" target="_blank" rel="noopener"
+           data-ja="文章の感情を、文単位と評価対象ごとに取り出す"
            data-ch="GitHub リポジトリ（サンプルコード）" data-into="Azure（Bicep でデプロイ）|Python のサンプル"
-           data-tech="Azure AI Services · Bicep · Python" data-host="github.com/yukurash"
-           data-desc="Zenn のシリーズ「5分でわかる Foundry Tools」のサンプルコード集。感情分析、請求書の読み取り、有害テキストの検出、画像のタグと OCR、英語の発音評価を、記事ごとのフォルダにすぐデプロイできる Bicep と最小コードで置いている。認証はキーを持たない Entra ID 方式。">
+           data-tech="Azure Language · Bicep · Python" data-host="github.com/yukurash"
+           data-desc="Azure Language の感情分析とオピニオンマイニングを、Bicep 1本でデプロイして最小コードで動かす。文章全体と文ごとのポジティブ／ネガティブに加えて、「料理」「接客」のような評価対象ごとの感情まで取り出す。認証はキーを持たない Entra ID 方式。">
           <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M15 8h-6v32h6M33 8h6v32h-6"/>
-            <rect x="17" y="14" width="6" height="6" fill="currentColor" stroke="none"/>
-            <rect x="25" y="14" width="6" height="6"/>
-            <rect x="17" y="22" width="6" height="6"/>
-            <rect x="25" y="22" width="6" height="6" fill="currentColor" stroke="none"/>
-            <rect x="17" y="30" width="6" height="6" fill="currentColor" stroke="none" opacity=".45"/>
+            <path d="M6 10h36v22H20l-8 7v-7H6z"/>
+            <circle cx="17" cy="20" r="2" fill="currentColor" stroke="none"/><circle cx="31" cy="20" r="2" fill="currentColor" stroke="none"/>
+            <path d="M17 26c4 3 10 3 14 0"/>
           </svg></span>
-          <span class="nm">5min Foundry Tools</span>
-          <span class="ja">5分でわかる Foundry Tools シリーズ</span>
+          <span class="nm">Azure Language</span>
+          <span class="ja">感情分析を5分で試す</span>
           <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
-          <span class="cd">Azure の AI サービス5種を、Bicep 1本と最小コードで試せる。記事ごとにフォルダを用意。</span>
+          <span class="cd">文章全体・文ごと・評価対象ごとの感情を取り出す。Bicep 1本と最小コード。</span>
         </a>
         <a class="artlink" href="https://zenn.dev/yukurash/articles/13d11e063d0f99" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/dc5cbcc2559ea0" data-artt="【5分でわかる Foundry Tools シリーズ】Azure Document Intelligence で請求書を読み取る" href="https://github.com/yukurash/zenn-5min-foundry-tools/tree/main/docintel-invoice" target="_blank" rel="noopener"
+           data-ja="請求書の PDF から、ベンダー名・請求先・合計・明細を項目ごとに取り出す"
+           data-ch="GitHub リポジトリ（サンプルコード）" data-into="Azure（Bicep でデプロイ）|Python のサンプル"
+           data-tech="Azure Document Intelligence · Bicep · Python" data-host="github.com/yukurash"
+           data-desc="Azure Document Intelligence の請求書モデル（prebuilt-invoice）を、Bicep 1本でデプロイして最小コードで動かす。サンプルの請求書 PDF から、ベンダー名・請求先・請求番号・日付・小計や合計・明細（品目・数量・金額）を、信頼度つきの項目として読み取る。サンプル PDF もリポジトリに同梱。認証はキーを持たない Entra ID 方式。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M11 5h19l8 8v30H11z"/><path d="M30 5v8h8"/>
+            <path d="M16 22h16M16 28h16M16 34h9" stroke-width="2.2"/>
+          </svg></span>
+          <span class="nm">Document Intelligence</span>
+          <span class="ja">請求書を5分で読み取る</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">請求書 PDF からベンダー名・合計・明細を項目ごとに読み取る。サンプル PDF つき。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/dc5cbcc2559ea0" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/2eb2ba12fc497c" data-artt="【5分でわかる Foundry Tools シリーズ】Azure AI Content Safety で有害テキストを検出する" href="https://github.com/yukurash/zenn-5min-foundry-tools/tree/main/contentsafety-text" target="_blank" rel="noopener"
+           data-ja="テキストの有害さを、4つのカテゴリと深刻度で判定する"
+           data-ch="GitHub リポジトリ（サンプルコード）" data-into="Azure（Bicep でデプロイ）|Python のサンプル"
+           data-tech="Azure AI Content Safety · Bicep · Python" data-host="github.com/yukurash"
+           data-desc="Azure AI Content Safety のテキストモデレーション（Analyze Text）を、Bicep 1本でデプロイして最小コードで動かす。憎悪・自傷・性的・暴力の4カテゴリそれぞれについて、深刻度（severity）を返す。投稿フォームや生成 AI の出力チェックに組み込む前の確認に。認証はキーを持たない Entra ID 方式。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M24 5l16 6v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/>
+            <path d="M24 15v12" stroke-width="2.6"/><circle cx="24" cy="32" r="1.8" fill="currentColor" stroke="none"/>
+          </svg></span>
+          <span class="nm">Content Safety</span>
+          <span class="ja">有害テキストを5分で検出する</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">憎悪・自傷・性的・暴力の4カテゴリで、テキストの深刻度を判定する。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/2eb2ba12fc497c" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
+        <a class="cell" data-art="https://zenn.dev/yukurash/articles/0c40a8eca488fa" data-artt="【5分でわかる Foundry Tools シリーズ】Azure Speech で英語の発音評価する" href="https://github.com/yukurash/zenn-5min-foundry-tools/tree/main/speech-pronunciation-assessment" target="_blank" rel="noopener"
+           data-ja="英文の読み上げを、4つのスコアと単語ごとの評価で採点する"
+           data-ch="GitHub リポジトリ（サンプルコード）" data-into="Azure（Bicep でデプロイ）|Python のサンプル"
+           data-tech="Azure Speech · Bicep · Python" data-host="github.com/yukurash"
+           data-desc="Azure Speech の発音評価（Pronunciation Assessment）を、Bicep 1本でデプロイして最小コードで動かす。参照する英文と読み上げ音声から、正確さ・流暢さ・完全性・韻律（Accuracy / Fluency / Completeness / Prosody）の4つのスコアと、単語ごとのスコアや読み飛ばしを返す。認証はキーを持たない Entra ID 方式。">
+          <span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="9" y="6" width="12" height="22" rx="6"/>
+            <path d="M5 21v2a10 10 0 0 0 20 0v-2M15 33v8M9 41h12"/>
+            <rect x="30" y="28" width="4" height="13" fill="currentColor" stroke="none"/>
+            <rect x="36" y="20" width="4" height="21" fill="currentColor" stroke="none" opacity=".45"/>
+            <rect x="42" y="14" width="3" height="27" fill="currentColor" stroke="none"/>
+          </svg></span>
+          <span class="nm">Azure Speech</span>
+          <span class="ja">英語の発音を5分で評価する</span>
+          <span class="mk"><span class="id">GH</span><span class="doc">解説記事</span></span>
+          <span class="cd">英文の読み上げを4つのスコアで採点し、単語ごとの評価と読み飛ばしも返す。</span>
+        </a>
+        <a class="artlink" href="https://zenn.dev/yukurash/articles/0c40a8eca488fa" target="_blank" rel="noopener">解説記事を読む <span>&#8599;</span></a>
         </div>
       </section>
 
